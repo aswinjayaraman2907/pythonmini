@@ -1,0 +1,10 @@
+a = int(input("ENTER THE FIRST NUMBER: "))
+b = int(input("ENTER THE SECOND NUMBER: "))
+
+print("ADD=",a+b)
+print("SUBTRACT=",a-b)
+print("MULTIPLY=",a*b)
+print("DIVIDE=",a/b)
+print("MODULUS=",a%b)
+print("FLOOR DIVISION=",a//b)
+print("EXPONENT=",a**b)
